@@ -1,7 +1,6 @@
 export const officialPayrollReference="https://www.datev.de/content/dam/markenassets/themen-und-produktgruppen/zielgruppen/zielgruppenuebergreifend/shop-assets/personalwirtschaft/lodas-musterauswertung-2025-deutsch.pdf";
 export const datevReferences=[
   {id:"robert",file:"datev-lodas-2025-robert-muster.pdf",name:"Robert-Muster Wichtig",publisherPage:2,net:"2.967,11 EUR",payout:"2.882,11 EUR"},
-  {id:"melanie",file:"datev-lodas-2025-melanie-muster.pdf",name:"Melanie-Muster Sommer",publisherPage:3,net:"4.212,90 EUR",payout:"3.069,93 EUR"},
 ] as const;
 export function datevReference(id:string){return datevReferences.find(r=>r.id===id||r.file===id);}
 export function hasOnlyDatevPayroll(item:{documents:{name:string;type:string;status:string}[]}) {
