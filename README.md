@@ -180,6 +180,12 @@ The signed-in local application now opens on **Dashboard** and exposes only **Da
 
 ![Current AI-103 Lab with eighteen capability groups and separate local, Azure-ready and Azure-verified status](docs/screenshots/insurance-classification-en.jpg)
 
+### Earlier walkthrough (21 October 2026)
+
+This GIF was recorded before the three-screen navigation and shows the earlier research navigation. It is kept as a dated walkthrough and is not a current screen recording.
+
+![Earlier English walkthrough from 21 October 2026 of the local document research flow](docs/screenshots/document-research-walkthrough-en-2026-10-21-v2.gif)
+
 ## Python Quick Start
 
 Use **Python 3.10+**. The standalone library needs no Java, Docker, Keycloak, Azure or LLM. Install the published alpha in an isolated environment:

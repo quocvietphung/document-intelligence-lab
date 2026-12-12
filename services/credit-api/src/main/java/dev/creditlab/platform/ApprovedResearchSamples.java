@@ -5,6 +5,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import java.security.MessageDigest;
 import java.util.HexFormat;
 import java.util.Map;
+import java.util.Set;
 
 /** Reprocessing is limited to exact hash-pinned private references, never a filename alone. */
 public final class ApprovedResearchSamples {
@@ -19,6 +20,8 @@ public final class ApprovedResearchSamples {
   public static boolean matchesDigest(String name,String digest){
     return ApprovedDatevSamples.matchesDigest(name,digest)||(HASHES.containsKey(name)&&HASHES.get(name).equals(digest));
   }
+  public static boolean isApproved(String name){return HASHES.containsKey(name);}
+  public static Set<String> names(){return HASHES.keySet();}
   public static boolean matches(String name,byte[] bytes){
     try{return matchesDigest(name,HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(bytes)));}
     catch(Exception error){return false;}
